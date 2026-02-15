@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "colorist",
+	"version": "${version}",
+	"name": "Colorist",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"yun"
+	],
+	"contact": {
+		"homepage": "https://rngoodday.dpdns.org/",
+		"sources": "https://github.com/1026073226"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/colorist/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.besson.colorist.Colorist"
+		],
+		"fabric-datagen": [
+			"com.besson.colorist.ColoristDataGenerator"
+		],
+		"client": [
+			"com.besson.colorist.ColoristClient"
+		]
+	},
+	"mixins": [
+		"colorist.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
